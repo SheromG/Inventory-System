@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import logo from '../app/icon.png';
+import logo from '../app/icon.svg';
 import ThemeButton from './ThemeButton';
 
 const PAGES = [
